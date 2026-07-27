@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "checkin_id": 42,
+  "senior_id": 1,
+  "risk_level": "high",
+  "risk_score": 75,
+  "perception": {
+    "mood": "distressed",
+    "pain_mentioned": true,
+    "fall_mentioned": true,
+    "medication_missed": false,
+    "loneliness": false,
+    "confusion": false,
+    "distress": true,
+    "refused_help": true,
+    "topics": ["fall", "pain"],
+    "notable_quotes": [
+      "I slipped in the bathroom last night.",
+      "I think I need help."
+    ],
+    "continuity_to_remember": "Hip still sore after bathroom slip",
+    "summary": "Reported a bathroom fall with hip pain and dizziness; asked family to be notified."
+  },
+  "factors": [
+    {
+      "code": "FALL_REPORTED",
+      "label": "Fall or slip reported",
+      "weight": 40,
+      "evidence": "Senior described a fall or slip"
+    }
+  ],
+  "rules_fired": ["FALL_REPORTED", "PAIN_ACUTE", "DIZZINESS", "HELP_REQUESTED"],
+  "recommended_action": "urgent_call",
+  "caregiver_message": "Guardian alert (HIGH) for Dorothy: ...",
+  "human_must_act": true,
+  "generated_at": "2026-07-27T12:00:00Z"
+}
