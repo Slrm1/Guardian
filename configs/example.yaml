@@ -1,0 +1,9 @@
+watches:
+  - name: quotes-example
+    url: https://quotes.toscrape.com/
+    selector: .quote .text
+    adaptive: true
+
+  - name: example-homepage
+    url: https://example.com/
+    selector: h1
